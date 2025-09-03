@@ -3,7 +3,9 @@ import React from 'react'
 function Home2() {
   return (
     <div>
-      Home Page 
+      Home 2
     </div>
   )
-}njnjnjnjnjnjnjnjnjnjnjnjnjnjnjnjnjnjnjnknkjkjknjknjkjkjkjkjkjkjkjkjkjkjkjkjkjkjkjjkjkjkjkjkjkjkjkjkjkjkjkjjkjkjkjkjkjjkjkjjkjkjkjkjhjhjhjhjhjhjhjhjhjhjjkjkjkjkjkjkjkjkjkjkjkjkkjkjkjkjkjkjkjkjjkjkjkkjkjkjjkjkddddfddfdfdfdfdfdfdfdfdfdfddccvcvcvcvcvcvcvcvcvcvcvcvcvccvcvcvcvcvcvfgfgfgfgfgfgnnjnjgfgfgfgfgffgfgfgfgfgfgfgfg
+}
+
+export default Home2

@@ -1,19 +1,21 @@
 import React from 'react'
-import {NavLink} from 'react-router-dom'
+import { NavLink} from 'react-router-dom'
+import './Navbar.css'
 function Navbar() {
-    const navLinkStyle=({isActive})=>{
-      return{
-        fontWeight:isActive?"bold":"normal",
-        textDecoration:isActive?"none":"underline"
-      }   
+    const NavLinkStyles=({isActive})=>{
+        return{
+            fontWeight:isActive?'bold':'normal',
+            textDecoration:isActive?"none":"underline"
+        }  
+
     } 
   return (
-    <div> 
-      <NavLink to='/' style={navLinkStyle}>Home</NavLink>
-      <NavLink to='/about' style={navLinkStyle}>About</NavLink>
-    </div>
+  <nav className='primary-nav'>
+    <NavLink style={NavLinkStyles} to='/' >Home</NavLink>
+    <NavLink style={NavLinkStyles} to='/about'>About</NavLink>
+    <NavLink style={NavLinkStyles} to='/product'>Products</NavLink>
+  </nav>
   ) 
-}   
-
-export default Navbar 
- 
+} 
+export default Navbar
+  
