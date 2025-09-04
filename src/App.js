@@ -2,8 +2,11 @@ import { Routes,Route, Navigate } from 'react-router-dom';
 import './App.css';
 import ProductList from './Components/ProductList';
 import ProductDetails from './Components/ProductDetails';
-import Main from './Components/Main';
-import MainSub from './Components/MainSub';
+
+import PortFolioHome from './Components/PortFolioHome';
+import PortFolioAbout from './Components/PortFolioAbout';
+import PortFolioNav from './Components/PortFolioNav';
+import MovieNavbar from './Components/MovieNavbar';
 // import Home from './Components/Home';
 // import About from './Components/About';
 
@@ -31,6 +34,7 @@ function App() {
   <div> 
     {/* <Navbar/> */}
     {/* <Navbar2/> */}
+ <MovieNavbar/>
     <Routes>
       {/* <Route path='/' element={<Home/>}/>
       <Route path='about' element={<About/>}/>
@@ -52,8 +56,8 @@ function App() {
        <Route path='navigate' element={<Navigate/>}></Route> */}
        {/* <Route path="/" element={<ProductList/>}></Route>
        <Route path="/product/:id" element={<ProductDetails/>}></Route> */}
-       <Route path='/about' element={<Main/>}/>
-       <Route path='/' element={<MainSub/>}></Route>
+     <Route path='about' element={<PortFolioAbout/>}/>
+     <Route path='/' element={<PortFolioHome/>}/>
     </Routes> 
     </div>      
   
